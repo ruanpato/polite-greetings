@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Build a static binary; the time zone database is embedded (time/tzdata).
-FROM golang:1.27.4-alpine AS build
+FROM golang:1.27.5-alpine AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
